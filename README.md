@@ -2,15 +2,23 @@
 
 A full-stack web application designed to help users learn about disasters, access emergency information, and improve disaster preparedness through an interactive educational platform.
 
+
 ## Features
 
 - **Dashboard:** Central interface for accessing disaster preparedness resources.
 - **Disaster Guide:** Educational information about floods, earthquakes, fires, and cyclones.
-- **Disaster Alerts:** Displays disaster alerts with severity and location information.
+- **Weather Updates & Risk Monitoring:**
+  - Fetches current weather conditions using the Open-Meteo API.
+  - Supports 8 Indian cities: Delhi, Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad, Pune, and Lucknow.
+  - Provides a city selection dropdown.
+  - Displays temperature, humidity, wind speed, and precipitation.
+  - Provides basic weather-based monitoring indicators using predefined thresholds.
 - **Emergency Contacts:** Provides important emergency contact numbers.
 - **Interactive Quiz:** Tests users' knowledge of disaster safety and preparedness.
 - **User Authentication:** Registration and login functionality.
 - **Responsive Frontend:** React-based interface with navigation between different sections.
+
+**Note:** Weather indicators are for educational and monitoring purposes only. They are not official government disaster warnings.
 
 ## Technology Stack
 
@@ -19,7 +27,7 @@ A full-stack web application designed to help users learn about disasters, acces
 | Frontend | React.js, JavaScript, CSS |
 | Backend | Python, FastAPI |
 | Database | SQLite |
-| API Integration | REST APIs, Axios |
+| API Integration | REST APIs, Axios,Open-Meteo API |
 | Routing | React Router |
 | Development Tools | VS Code, Git, GitHub |
 
@@ -133,7 +141,7 @@ Frontend runs at:
 |---|---|---|
 | GET | `/` | API status |
 | GET | `/disasters` | Retrieve disaster information |
-| GET | `/alerts` | Retrieve disaster alerts |
+| GET | `/alerts?city=Delhi` | Retrieve current weather data and monitoring indicators for the selected city |
 | GET | `/contacts` | Retrieve emergency contacts |
 | GET | `/quiz` | Retrieve quiz question |
 | POST | `/signup` | Register a user |
@@ -144,6 +152,14 @@ Frontend runs at:
 SQLite is used to store user registration information.
 
 The database is created automatically by the backend authentication module when the application starts.
+
+
+## External API
+
+Weather data is provided by [Open-Meteo](https://open-meteo.com/).
+
+The application uses the Open-Meteo Forecast API to retrieve current weather conditions for supported Indian cities.
+
 
 ## Future Improvements
 
