@@ -169,6 +169,19 @@ The application uses the Open-Meteo Forecast API to retrieve current weather con
 - Improved authentication and security.
 - Additional interactive quizzes and assessments.
 
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Weather Updates
+![Weather Updates](screenshots/weather-updates.png)
+
+### Emergency Contacts
+![Emergency Contacts](screenshots/emergency-contacts.png)
+
+
 ## Author
 
 **Puru Vashishtha**
